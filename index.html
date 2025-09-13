@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIABLO-2 - Solusi Percetakan Terpercaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #065f46 0%, #10b981 50%, #34d399 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gradient-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: transparent;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-hover::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .card-hover:hover::before {
+            left: 100%;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(16, 185, 129, 0.3);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { 
+                opacity: 1; 
+                transform: scale(1);
+            }
+            50% { 
+                opacity: 0.8; 
+                transform: scale(1.05);
+            }
+        }
+        
+        .floating {
+            animation: floating 4s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-15px) rotate(1deg); }
+            50% { transform: translateY(-10px) rotate(0deg); }
+            75% { transform: translateY(-20px) rotate(-1deg); }
+        }
+        
+        .glow-text {
+            text-shadow: none;
+        }
+        
+        .bounce-in {
+            animation: bounceIn 1s ease-out;
+        }
+        
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+            70% {
+                transform: scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        .slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+        
+        @keyframes slideInLeft {
+            0% {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+        
+        @keyframes slideInRight {
+            0% {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .rotate-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        .card-hover:hover .rotate-icon {
+            transform: rotate(360deg);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #065f46, #10b981, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .neon-border {
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
+            border: 2px solid rgba(16, 185, 129, 0.3);
+        }
+        
+        .neon-border:hover {
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+            border: 2px solid rgba(16, 185, 129, 0.5);
+        }
+        
+        .typewriter {
+            overflow: hidden;
+            border-right: 3px solid rgba(255,255,255,0.75);
+            white-space: nowrap;
+            animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+        
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: rgba(255,255,255,0.75); }
+        }
+        
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-2xl relative z-50">
+        <div class="container mx-auto px-6 py-6">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4 slide-in-left">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg neon-border">
+                        <span class="text-green-600 font-black text-2xl">D2</span>
+                    </div>
+                    <div>
+                        <h1 class="text-3xl font-black glow-text">DIABLO-2</h1>
+                        <p class="text-green-100 text-base font-medium">✨ Solusi Percetakan Terpercaya ✨</p>
+                    </div>
+                </div>
+                <div class="hidden lg:flex items-center space-x-8 slide-in-right">
+                    <div class="text-right glass-effect rounded-xl p-4">
+                        <p class="text-sm font-medium mb-1">📍 Jl. Raya Pantai Prigi Watulimo, Trenggalek</p>
+                        <p class="text-sm font-medium mb-1">📞 Admin: <span class="font-bold text-yellow-300">081232903613</span></p>
+                        <p class="text-sm font-medium">🕐 Jam Operasional: <span class="font-bold text-yellow-300">08:00 - 17:00</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-32 relative overflow-hidden min-h-screen flex items-center">
+        <!-- Simple Background -->
+        <div class="absolute inset-0">
+            <!-- Minimal Floating Shapes -->
+            <div class="absolute top-20 left-10 w-20 h-20 bg-white bg-opacity-5 rounded-full floating" style="animation-delay: 0s;"></div>
+            <div class="absolute top-40 right-20 w-16 h-16 bg-white bg-opacity-5 rounded-lg floating" style="animation-delay: 1s;"></div>
+            <div class="absolute bottom-40 left-20 w-12 h-12 bg-white bg-opacity-5 rounded-full floating" style="animation-delay: 2s;"></div>
+            <div class="absolute bottom-20 right-40 w-24 h-24 bg-white bg-opacity-5 rounded-lg floating" style="animation-delay: 0.5s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="bounce-in">
+                <div class="mb-8">
+                    <h2 class="text-8xl font-black mb-4 glow-text typewriter inline-block">DIABLO-2</h2>
+                </div>
+                <p class="text-2xl mb-4 text-green-100 font-medium slide-in-left">🎨 Percetakan Berkualitas Tinggi 🎨</p>
+                <p class="text-xl mb-12 text-green-200 slide-in-right">✨ Dengan Desain Gratis untuk Semua Kebutuhan Bisnis Anda ✨</p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <button onclick="scrollToProducts()" class="bg-white text-green-600 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition duration-300 shadow-2xl neon-border transform hover:scale-105">
+                        🚀 Lihat Produk Kami
+                    </button>
+                    <button onclick="contactAdmin()" class="bg-transparent border-2 border-white text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-white hover:text-green-600 transition duration-300 shadow-2xl transform hover:scale-105">
+                        📞 Hubungi Sekarang
+                    </button>
+                </div>
+                
+                <!-- Stats Section -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                    <div class="glass-effect rounded-xl p-6 bounce-in" style="animation-delay: 0.2s;">
+                        <div class="text-4xl font-black text-yellow-300">1000+</div>
+                        <div class="text-green-100 font-medium">Pelanggan Puas</div>
+                    </div>
+                    <div class="glass-effect rounded-xl p-6 bounce-in" style="animation-delay: 0.4s;">
+                        <div class="text-4xl font-black text-yellow-300">8</div>
+                        <div class="text-green-100 font-medium">Produk Unggulan</div>
+                    </div>
+                    <div class="glass-effect rounded-xl p-6 bounce-in" style="animation-delay: 0.6s;">
+                        <div class="text-4xl font-black text-yellow-300">100%</div>
+                        <div class="text-green-100 font-medium">Desain Gratis</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-24 bg-gradient-to-br from-gray-50 to-green-50 relative overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-green-500 rounded-full -translate-x-48 -translate-y-48"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-green-500 rounded-full translate-x-48 translate-y-48"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-20">
+                <h3 class="text-6xl font-black gradient-text mb-6 bounce-in">Produk & Layanan Kami</h3>
+                <p class="text-gray-600 text-2xl font-medium slide-in-left">🌟 Solusi Lengkap untuk Kebutuhan Percetakan dan Promosi Bisnis Anda 🌟</p>
+                <div class="w-32 h-2 bg-gradient-to-r from-green-500 to-green-300 mx-auto mt-6 rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Banner/MMT -->
+                <div class="card-hover bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 border-2 border-green-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H3V5h18v14z"/>
+                                <path d="M5 7h14v2H5V7zm0 4h14v2H5v-2zm0 4h10v2H5v-2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Banner / MMT</h4>
+                        <div class="w-16 h-1 bg-green-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">🎯 Spanduk berkualitas tinggi untuk promosi outdoor yang tahan cuaca. Cocok untuk grand opening, event, dan iklan bisnis dengan hasil cetak tajam dan warna yang tahan lama.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-green-500 to-green-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">🌧️ Tahan Cuaca</span>
+                    </div>
+                </div>
+
+                <!-- X-Banner -->
+                <div class="card-hover bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 border-2 border-blue-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                                <path d="M8 11l2 2 4-4" stroke="white" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">X-Banner</h4>
+                        <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">📱 Display portable yang mudah dipasang untuk pameran, seminar, dan presentasi. Desain elegan dengan kualitas cetak premium yang membuat brand Anda tampil profesional.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">🎒 Portable</span>
+                    </div>
+                </div>
+
+                <!-- Roll Banner -->
+                <div class="card-hover bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-8 border-2 border-purple-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6 2c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6H6zm7 7V3.5L18.5 9H13z"/>
+                                <circle cx="9" cy="16" r="1"/>
+                                <circle cx="15" cy="16" r="1"/>
+                                <path d="M7 12h10v1H7z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Roll Banner</h4>
+                        <div class="w-16 h-1 bg-purple-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">🎯 Banner gulung praktis dengan sistem retractable yang mudah dibawa kemana-mana. Ideal untuk booth pameran, lobby kantor, dan acara promosi dengan setup yang cepat.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-purple-500 to-purple-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">🔄 Retractable</span>
+                    </div>
+                </div>
+
+                <!-- Kartu Nama -->
+                <div class="card-hover bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-2xl p-8 border-2 border-indigo-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12z"/>
+                                <circle cx="9" cy="10" r="2"/>
+                                <path d="M7 16c0-1.1.9-2 2-2s2 .9 2 2"/>
+                                <path d="M13 9h5v1h-5zm0 2h5v1h-5zm0 2h3v1h-3z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Kartu Nama</h4>
+                        <div class="w-16 h-1 bg-indigo-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">💼 Kartu nama premium dengan berbagai pilihan bahan dan finishing. Cetak berkualitas tinggi yang memberikan kesan profesional dan meningkatkan kredibilitas bisnis Anda.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-indigo-500 to-indigo-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">⭐ Premium Quality</span>
+                    </div>
+                </div>
+
+                <!-- Piagam -->
+                <div class="card-hover bg-gradient-to-br from-amber-50 to-amber-100 rounded-2xl p-8 border-2 border-amber-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                <circle cx="12" cy="12" r="3" fill="none" stroke="white" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Piagam</h4>
+                        <div class="w-16 h-1 bg-amber-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">🏆 Piagam penghargaan dengan desain eksklusif dan bahan berkualitas tinggi. Cocok untuk apresiasi karyawan, penghargaan lomba, dan sertifikat prestasi yang berkesan.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-amber-500 to-amber-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">👑 Eksklusif</span>
+                    </div>
+                </div>
+
+                <!-- Sertifikat -->
+                <div class="card-hover bg-gradient-to-br from-teal-50 to-teal-100 rounded-2xl p-8 border-2 border-teal-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-teal-500 to-teal-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6 2c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6H6zm7 7V3.5L18.5 9H13z"/>
+                                <circle cx="9" cy="16" r="1"/>
+                                <circle cx="15" cy="16" r="1"/>
+                                <path d="M7 12h10v1H7z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Sertifikat</h4>
+                        <div class="w-16 h-1 bg-teal-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">📜 Sertifikat resmi dengan desain profesional untuk pelatihan, workshop, dan kursus. Menggunakan kertas berkualitas tinggi dengan cetakan yang tajam dan tahan lama.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-teal-500 to-teal-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">✅ Resmi</span>
+                    </div>
+                </div>
+
+                <!-- Stiker -->
+                <div class="card-hover bg-gradient-to-br from-pink-50 to-pink-100 rounded-2xl p-8 border-2 border-pink-200 shadow-xl">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-pink-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg rotate-icon">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                <circle cx="12" cy="12" r="8" fill="none" stroke="white" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Stiker</h4>
+                        <div class="w-16 h-1 bg-pink-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">🎨 Stiker custom dengan berbagai ukuran dan bahan. Dari stiker produk, label kemasan, hingga stiker promosi dengan kualitas lem yang kuat dan warna yang vibrant.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-pink-500 to-pink-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">🎯 Custom</span>
+                    </div>
+                </div>
+
+                <!-- Free Design -->
+                <div class="card-hover bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-2xl p-8 border-4 border-yellow-300 shadow-2xl relative overflow-hidden neon-border">
+                    <div class="absolute top-0 right-0 bg-gradient-to-r from-yellow-400 to-orange-400 text-white px-4 py-2 text-sm font-black rounded-bl-2xl shadow-lg">
+                        🎉 GRATIS!
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg pulse-animation">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                <path d="M9.5 11c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5z" fill="white"/>
+                                <path d="M12 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" fill="none" stroke="white" stroke-width="0.5"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-black text-gray-800 mb-2">Free Desain</h4>
+                        <div class="w-16 h-1 bg-yellow-500 mx-auto rounded-full"></div>
+                    </div>
+                    <p class="text-gray-600 text-center mb-6 leading-relaxed">🎨 Layanan desain grafis GRATIS untuk semua produk! Tim desainer profesional kami siap membantu mewujudkan ide kreatif Anda menjadi desain yang menarik dan berkualitas.</p>
+                    <div class="text-center">
+                        <span class="bg-gradient-to-r from-yellow-500 to-orange-500 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg">🎁 100% Gratis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="gradient-bg text-white py-24 relative overflow-hidden">
+        <!-- Animated Background -->
+        <div class="absolute inset-0">
+            <div class="absolute top-10 left-10 w-32 h-32 bg-white bg-opacity-5 rounded-full floating" style="animation-delay: 0s;"></div>
+            <div class="absolute top-20 right-20 w-24 h-24 bg-white bg-opacity-5 rounded-lg floating" style="animation-delay: 1s;"></div>
+            <div class="absolute bottom-20 left-32 w-20 h-20 bg-white bg-opacity-5 rounded-full floating" style="animation-delay: 2s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h3 class="text-5xl font-black mb-6 glow-text bounce-in">Hubungi Kami Sekarang</h3>
+                <p class="text-green-100 text-2xl font-medium slide-in-left">🚀 Siap melayani kebutuhan percetakan Anda dengan kualitas terbaik 🚀</p>
+                <div class="w-32 h-2 bg-white mx-auto mt-6 rounded-full opacity-50"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10 text-center">
+                <div class="glass-effect rounded-2xl p-8 backdrop-blur-sm shadow-2xl card-hover">
+                    <div class="text-6xl mb-6 floating">📍</div>
+                    <h4 class="font-black text-2xl mb-4 text-yellow-300">Alamat Kami</h4>
+                    <p class="text-green-100 text-lg leading-relaxed">Jl. Raya Pantai Prigi Watulimo<br><span class="font-bold text-white">Trenggalek</span></p>
+                    <div class="mt-4 w-16 h-1 bg-yellow-400 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="glass-effect rounded-2xl p-8 backdrop-blur-sm shadow-2xl card-hover">
+                    <div class="text-6xl mb-6 floating" style="animation-delay: 0.5s;">📞</div>
+                    <h4 class="font-black text-2xl mb-4 text-yellow-300">Kontak Admin</h4>
+                    <p class="text-green-100 text-xl font-bold mb-4">081232903613</p>
+                    <button onclick="contactAdmin()" class="bg-white text-green-600 px-8 py-4 rounded-full text-lg font-bold hover:bg-green-50 transition duration-300 shadow-lg transform hover:scale-105 neon-border">
+                        💬 Chat Sekarang
+                    </button>
+                    <div class="mt-4 w-16 h-1 bg-yellow-400 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="glass-effect rounded-2xl p-8 backdrop-blur-sm shadow-2xl card-hover">
+                    <div class="text-6xl mb-6 floating" style="animation-delay: 1s;">🕐</div>
+                    <h4 class="font-black text-2xl mb-4 text-yellow-300">Jam Operasional</h4>
+                    <p class="text-green-100 text-lg mb-2">Senin - Sabtu</p>
+                    <p class="text-white text-2xl font-black">08:00 - 17:00</p>
+                    <div class="mt-4 w-16 h-1 bg-yellow-400 mx-auto rounded-full"></div>
+                </div>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="text-center mt-16">
+                <div class="bg-white bg-opacity-10 rounded-2xl p-8 backdrop-blur-sm inline-block">
+                    <h4 class="text-3xl font-black mb-4 text-yellow-300">🎯 Siap Berkreasi?</h4>
+                    <p class="text-green-100 text-xl mb-6">Konsultasi GRATIS untuk semua kebutuhan percetakan Anda!</p>
+                    <button onclick="contactAdmin()" class="bg-yellow-400 text-gray-800 px-12 py-5 rounded-full text-xl font-black hover:bg-yellow-300 transition duration-300 shadow-2xl transform hover:scale-105">
+                        🚀 Mulai Konsultasi
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 text-white py-12 relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-full h-full">
+                <div class="grid grid-cols-8 gap-4 h-full">
+                    <div class="bg-green-500 rounded-full w-2 h-2 floating" style="animation-delay: 0s;"></div>
+                    <div class="bg-green-400 rounded-full w-3 h-3 floating" style="animation-delay: 0.5s;"></div>
+                    <div class="bg-green-300 rounded-full w-2 h-2 floating" style="animation-delay: 1s;"></div>
+                    <div class="bg-green-500 rounded-full w-4 h-4 floating" style="animation-delay: 1.5s;"></div>
+                    <div class="bg-green-400 rounded-full w-2 h-2 floating" style="animation-delay: 2s;"></div>
+                    <div class="bg-green-300 rounded-full w-3 h-3 floating" style="animation-delay: 2.5s;"></div>
+                    <div class="bg-green-500 rounded-full w-2 h-2 floating" style="animation-delay: 3s;"></div>
+                    <div class="bg-green-400 rounded-full w-3 h-3 floating" style="animation-delay: 3.5s;"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="flex items-center justify-center space-x-4 mb-6">
+                <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center shadow-xl neon-border">
+                    <span class="text-white font-black text-2xl">D2</span>
+                </div>
+                <div class="text-left">
+                    <span class="text-4xl font-black gradient-text">DIABLO-2</span>
+                    <p class="text-green-300 text-sm font-medium">Solusi Percetakan Terpercaya</p>
+                </div>
+            </div>
+            
+            <div class="mb-8">
+                <p class="text-gray-300 text-lg mb-4">🎨 Mewujudkan Kreativitas Tanpa Batas 🎨</p>
+                <div class="flex justify-center space-x-8 text-sm">
+                    <span class="text-green-400 font-semibold">📍 Trenggalek</span>
+                    <span class="text-green-400 font-semibold">📞 081232903613</span>
+                    <span class="text-green-400 font-semibold">🕐 08:00-17:00</span>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6">
+                <p class="text-gray-400 text-sm">© 2024 <span class="text-green-400 font-bold">DIABLO-2</span>. All rights reserved. Made with ❤️ for your business success.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToProducts() {
+            document.getElementById('products').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+        
+        function contactAdmin() {
+            alert('Silakan hubungi admin melalui kontak yang tersedia untuk konsultasi dan pemesanan!');
+        }
+        
+        // Add scroll animation
+        window.addEventListener('scroll', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach(card => {
+                const cardTop = card.getBoundingClientRect().top;
+                const cardVisible = 150;
+                
+                if (cardTop < window.innerHeight - cardVisible) {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                } else {
+                    card.style.opacity = '0.8';
+                    card.style.transform = 'translateY(20px)';
+                }
+            });
+        });
+        
+        // Initialize cards
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach(card => {
+                card.style.transition = 'all 0.6s ease';
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97e40914d30d3fa1',t:'MTc1NzcyODY2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
